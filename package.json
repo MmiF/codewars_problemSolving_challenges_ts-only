@@ -1,0 +1,24 @@
+{
+  "name": "codewars",
+  "version": "1.0.0",
+  "description": "I try to solve these problems by myself, I found these challenges from different sources not only from CodeWars & I highly recommend to try some of these on your own,",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MmiF/codewars_problemSolving_challenges.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MmiF/codewars_problemSolving_challenges/issues"
+  },
+  "homepage": "https://github.com/MmiF/codewars_problemSolving_challenges#readme",
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
+}
