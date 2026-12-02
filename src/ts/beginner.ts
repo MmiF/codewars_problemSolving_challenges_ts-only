@@ -15,3 +15,25 @@ function sumOfDigits(n: number): number | string {
 }
 let sumOfDigitsRes = sumOfDigits(123);
 console.log(sumOfDigitsRes);
+
+console.log(
+  "---------------------------------------------------------------------------------",
+);
+
+// Challenge 2
+// The factorial of a whole number n, written n!, is the product of every whole number from 1 up to n.
+// For example, 4! = 1 × 2 × 3 × 4 = 24. By definition 0! = 1. Your function gets n and returns n!.
+
+function factorial(n: number) {
+  // Write code here
+  if (typeof n !== "number") return;
+  if (n <= 0 || n >= 12)
+    return "provided argument should be abover zero and under twelve";
+  let finalNum: number = 1;
+  for (let i = 1; i <= n; i++) {
+    finalNum *= i;
+  }
+  return finalNum;
+}
+const factorialRes = factorial(5);
+console.log(factorialRes);
