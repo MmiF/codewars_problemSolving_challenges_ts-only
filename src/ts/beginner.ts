@@ -37,3 +37,20 @@ function factorial(n: number) {
 }
 const factorialRes = factorial(5);
 console.log(factorialRes);
+
+console.log(
+  "---------------------------------------------------------------------------------",
+);
+
+// Challenge 3
+// The Fibonacci numbers start with F(0) = 0 and F(1) = 1, and every later number is the sum of the two before it: F(n) = F(n-1) + F(n-2). The sequence begins 0, 1, 1, 2, 3, 5, 8, 13. Your function gets n and returns F(n).
+
+function fib(n: number): number {
+  // Write code here
+  let num = 0;
+  for (let i = 0; i < n; i++) {
+    console.log((num += i));
+  }
+  // console.log(num);
+}
+fib(4);
