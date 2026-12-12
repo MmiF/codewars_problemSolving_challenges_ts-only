@@ -47,10 +47,14 @@ console.log(
 
 function fib(n: number): number {
   // Write code here
-  let num = 0;
-  for (let i = 0; i < n; i++) {
-    console.log((num += i));
+  if (n <= 1) return n;
+  let prev = 0;
+  let curr = 1;
+
+  for (let i = 2; i < n; i++) {
+    [prev, curr] = [curr, prev + curr];
   }
-  // console.log(num);
+  console.log(prev + curr);
+  return prev + curr;
 }
 fib(4);
